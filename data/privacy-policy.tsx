@@ -397,8 +397,7 @@ const en: PolicyDocument = {
             </li>
             <li>
               <strong>Third-party features.</strong> The live chat widget
-              (Tawk.to) sets cookies to keep your conversation, and our video
-              tour loads from YouTube only when you press play.
+              (Tawk.to) sets cookies to keep your conversation.
             </li>
           </ul>
           <p>
@@ -914,7 +913,6 @@ const th: PolicyDocument = {
             <li>
               <strong>ฟีเจอร์จากบุคคลที่สาม</strong> วิดเจ็ตแชทสด (Tawk.to)
               ใช้คุกกี้เพื่อเก็บบทสนทนาของคุณ
-              และวิดีโอแนะนำการใช้งานจะโหลดจาก YouTube เมื่อคุณกดเล่นเท่านั้น
             </li>
           </ul>
           <p>

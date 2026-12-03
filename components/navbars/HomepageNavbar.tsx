@@ -8,7 +8,6 @@ import { useGetUser } from "../../react-query/user";
 import { LayoutDataLanguage } from "../../data/languages/layout";
 import LanguageSelect from "../common/LanguageSelect";
 
-const GUIDE_URL = "https://document-tatugaschool.my.canva.site";
 
 type NavItem = { title: string; href: string; external?: boolean };
 
@@ -65,8 +64,8 @@ function HomepageNavbar() {
 
   const links: NavItem[] = [
     { title: LayoutDataLanguage.nav_pricing(lang), href: "/price" },
+    { title: LayoutDataLanguage.nav_how_to(lang), href: "/how-to" },
     { title: LayoutDataLanguage.nav_news(lang), href: "/news" },
-    { title: LayoutDataLanguage.nav_guide(lang), href: GUIDE_URL, external: true },
     { title: LayoutDataLanguage.nav_contact(lang), href: "/support/contact-us" },
   ];
 
