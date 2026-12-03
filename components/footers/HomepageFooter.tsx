@@ -4,7 +4,6 @@ import React from "react";
 import { useGetLanguage } from "../../react-query";
 import { LayoutDataLanguage } from "../../data/languages/layout";
 
-const GUIDE_URL = "https://document-tatugaschool.my.canva.site";
 
 function HomepageFooter() {
   const language = useGetLanguage();
@@ -16,8 +15,8 @@ function HomepageFooter() {
       title: LayoutDataLanguage.footer_product(lang),
       links: [
         { title: LayoutDataLanguage.nav_pricing(lang), href: "/price" },
+        { title: LayoutDataLanguage.nav_how_to(lang), href: "/how-to" },
         { title: LayoutDataLanguage.nav_news(lang), href: "/news" },
-        { title: LayoutDataLanguage.nav_guide(lang), href: GUIDE_URL, external: true },
       ],
     },
     {

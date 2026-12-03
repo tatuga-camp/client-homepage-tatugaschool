@@ -495,28 +495,6 @@ export const HomeDataLanguage = {
     }
   },
 
-  // Video
-  video_heading: (language: Language) => {
-    switch (language) {
-      case "en":
-        return "Watch a quick tour";
-      case "th":
-        return "ดูวิดีโอแนะนำการใช้งาน";
-      default:
-        return "Watch a quick tour";
-    }
-  },
-  video_play: (language: Language) => {
-    switch (language) {
-      case "en":
-        return "Play the video tour";
-      case "th":
-        return "เล่นวิดีโอแนะนำ";
-      default:
-        return "Play the video tour";
-    }
-  },
-
   // Mascots
   mascots_heading: (language: Language) => {
     switch (language) {

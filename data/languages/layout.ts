@@ -22,14 +22,14 @@ export const LayoutDataLanguage = {
         return "News";
     }
   },
-  nav_guide: (language: Language) => {
+  nav_how_to: (language: Language) => {
     switch (language) {
       case "en":
-        return "User guide";
+        return "How to";
       case "th":
-        return "คู่มือการใช้งาน";
+        return "วิธีใช้งาน";
       default:
-        return "User guide";
+        return "How to";
     }
   },
   nav_contact: (language: Language) => {

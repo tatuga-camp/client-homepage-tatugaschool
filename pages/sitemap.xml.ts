@@ -4,6 +4,7 @@ import { getAllAnnouncements } from "../services/announcement";
 const SITE = "https://tatugaschool.com";
 const STATIC_PATHS = [
   "",
+  "/how-to",
   "/news",
   "/price",
   "/support/contact-us",
