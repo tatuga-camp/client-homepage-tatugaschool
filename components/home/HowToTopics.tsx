@@ -4,7 +4,7 @@ import { HOW_TO_TOPICS, howToDemoUrl } from "../../data/howTo";
 import { HowToDataLanguage } from "../../data/languages/howTo";
 
 /**
- * The how-to topics. Each card opens that topic's demo in the teacher app,
+ * The how-to topics. Each card opens that topic's demo in the teacher app or the student app,
  * where the visitor follows the steps on the real screens with sample data.
  */
 function HowToTopics({
@@ -46,7 +46,16 @@ function HowToTopics({
                     {HowToDataLanguage.minutes(language, topic.minutes)}
                   </span>
                 </span>
-                <span className="mt-5 block text-xl font-semibold leading-snug text-icon-color">
+                {topic.app === "student" && (
+                  <span className="mt-5 inline-flex w-max items-center rounded-full bg-info-color/20 px-3 py-1 text-sm font-semibold text-icon-color">
+                    {HowToDataLanguage.student_view(language)}
+                  </span>
+                )}
+                <span
+                  className={`block text-xl font-semibold leading-snug text-icon-color ${
+                    topic.app === "student" ? "mt-3" : "mt-5"
+                  }`}
+                >
                   {topic.title(language)}
                 </span>
                 <span className="mt-2 block flex-1 leading-relaxed text-icon-color/70">

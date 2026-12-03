@@ -146,6 +146,69 @@ export const HowToDataLanguage = {
         return "Read the grade table, change the grade ranges and open a student's report.";
     }
   },
+  make_a_quiz_title: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "สร้างแบบทดสอบ";
+      case "en":
+      default:
+        return "Make a quiz";
+    }
+  },
+  make_a_quiz_summary: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "สร้างแบบทดสอบ เพิ่มคำถาม กำหนดเวลา แล้วเผยแพร่ จากนั้นติดตามการสอบขณะที่นักเรียนตัวอย่างทำแบบทดสอบ";
+      case "en":
+      default:
+        return "Create a quiz, add questions, set a time limit and publish it, then watch the monitor as sample students take it.";
+    }
+  },
+  student_view: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "มุมมองนักเรียน";
+      case "en":
+      default:
+        return "Student view";
+    }
+  },
+  what_students_see_title: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "สิ่งที่นักเรียนเห็น";
+      case "en":
+      default:
+        return "What students see";
+    }
+  },
+  what_students_see_summary: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "เข้าห้องเรียนด้วยรหัสวิชา ดูงานที่ได้รับมอบหมาย ประกาศ การเช็กชื่อ และคะแนนของนักเรียน";
+      case "en":
+      default:
+        return "Join a subject with its code, then look through assignments, announcements, attendance and a student's scores.";
+    }
+  },
+  hand_in_work_title: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "ส่งงาน";
+      case "en":
+      default:
+        return "Hand in work";
+    }
+  },
+  hand_in_work_summary: (language: Language) => {
+    switch (language) {
+      case "th":
+        return "เปิดการบ้าน ทำงานให้เสร็จ แล้วกดส่งงานในมุมมองของนักเรียน";
+      case "en":
+      default:
+        return "Open a homework, finish it and hand it in, as a student would.";
+    }
+  },
   page_heading: (language: Language) => {
     switch (language) {
       case "th":
@@ -185,10 +248,10 @@ export const HowToDataLanguage = {
   seo_description: (language: Language) => {
     switch (language) {
       case "th":
-        return "เรียนรู้วิธีใช้งาน Tatuga School ด้วยการลงมือทำบนหน้าจอจริงกับข้อมูลตัวอย่าง ตั้งแต่สร้างรายวิชา เช็กชื่อ สั่งงาน ให้คะแนน ไปจนถึงดูเกรด โดยไม่ต้องสมัครสมาชิก";
+        return "เรียนรู้วิธีใช้งาน Tatuga School ด้วยการลงมือทำบนหน้าจอจริงกับข้อมูลตัวอย่าง ตั้งแต่สร้างรายวิชา เช็กชื่อ สั่งงาน ทำแบบทดสอบ ให้คะแนน ดูเกรด ไปจนถึงมุมมองของนักเรียน โดยไม่ต้องสมัครสมาชิก";
       case "en":
       default:
-        return "Learn Tatuga School by doing: follow step-by-step topics on the real screens with sample data, from your first subject to attendance, assignments, points and grades, with no sign-up.";
+        return "Learn Tatuga School by doing: follow step-by-step topics on the real screens with sample data, from your first subject to attendance, assignments, quizzes, points and grades, plus what students see, with no sign-up.";
     }
   },
 } as const;

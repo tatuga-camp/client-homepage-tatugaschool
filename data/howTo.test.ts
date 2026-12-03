@@ -32,9 +32,12 @@ test("only live topics are listed, each with text in both languages", () => {
       "first-subject",
       "take-attendance",
       "assign-and-grade",
+      "make-a-quiz",
       "give-points",
       "subject-tools",
       "grades-and-reports",
+      "what-students-see",
+      "hand-in-work",
     ],
   );
   for (const topic of HOW_TO_TOPICS) {
@@ -47,4 +50,39 @@ test("only live topics are listed, each with text in both languages", () => {
   }
   const titles = HOW_TO_TOPICS.map((topic) => topic.title("en"));
   assert.equal(new Set(titles).size, titles.length);
+});
+
+test("student-view topics link to the student app, the rest to the teacher app", () => {
+  const before = {
+    main: process.env.NEXT_PUBLIC_MAIN_CLIENT_URL,
+    student: process.env.NEXT_PUBLIC_STUDENT_CLIENT_URL,
+  };
+  process.env.NEXT_PUBLIC_MAIN_CLIENT_URL = "https://app.example.test";
+  process.env.NEXT_PUBLIC_STUDENT_CLIENT_URL = "https://student.example.test";
+  try {
+    assert.equal(
+      howToDemoUrl("make-a-quiz", "th"),
+      "https://app.example.test/demo/make-a-quiz?lang=th",
+    );
+    assert.equal(
+      howToDemoUrl("what-students-see", "en"),
+      "https://student.example.test/demo/what-students-see?lang=en",
+    );
+    assert.equal(
+      howToDemoUrl("hand-in-work", "th"),
+      "https://student.example.test/demo/hand-in-work?lang=th",
+    );
+    assert.deepEqual(
+      HOW_TO_TOPICS.filter((topic) => topic.app === "student").map((topic) => topic.id),
+      ["what-students-see", "hand-in-work"],
+    );
+  } finally {
+    for (const [key, value] of [
+      ["NEXT_PUBLIC_MAIN_CLIENT_URL", before.main],
+      ["NEXT_PUBLIC_STUDENT_CLIENT_URL", before.student],
+    ] as const) {
+      if (value === undefined) delete process.env[key];
+      else process.env[key] = value;
+    }
+  }
 });
