@@ -18,7 +18,13 @@ export type Mascot = {
   clips: MascotClip[];
 };
 
-const MASCOT_BASE = "https://storage.tatugaschool.com/AVATAR/animation";
+// `next dev` loads mascots from the development bucket, so new art can be
+// tried there first. Builds and tests use production.
+const STORAGE_HOST =
+  process.env.NODE_ENV === "development"
+    ? "development-storage.tatugaschool.com"
+    : "storage.tatugaschool.com";
+const MASCOT_BASE = `https://${STORAGE_HOST}/AVATAR/animation`;
 
 const mascot = (id: number, names: string[]): Mascot => {
   const folder = `${MASCOT_BASE}/mascot_${id}`;
@@ -68,6 +74,8 @@ export const MASCOTS: Mascot[] = [
   mascot(18, ["Waves hello", "Does a cute dance", "Doing The 6-7"]),
   mascot(19, ["Do muslim greet gesture", "Jumps for joy", "Doing The 6-7"]),
   mascot(20, ["Do muslim greet gesture", "Does a happy Thai", "Doing The 6-7"]),
+  mascot(21, ["Does a happy dance"]),
+  mascot(22, ["The mascot gives the", "The mascot lightly brushes"]),
 ];
 
 /**

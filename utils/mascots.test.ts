@@ -14,11 +14,12 @@ const SAFARI_MAC =
 const FIREFOX =
   "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:131.0) Gecko/20100101 Firefox/131.0";
 
-test("all 20 avatar mascots are listed in picker order", () => {
+test("every avatar mascot is listed in picker order, 1 to n", () => {
   assert.deepEqual(
     MASCOTS.map((mascot) => mascot.id),
-    Array.from({ length: 20 }, (_, index) => index + 1),
+    Array.from({ length: MASCOTS.length }, (_, index) => index + 1),
   );
+  assert.ok(MASCOTS.length >= 20);
   for (const mascot of MASCOTS) assert.ok(mascot.clips.length > 0);
 });
 
