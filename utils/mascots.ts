@@ -76,6 +76,11 @@ export const MASCOTS: Mascot[] = [
   mascot(20, ["Do muslim greet gesture", "Does a happy Thai", "Doing The 6-7"]),
   mascot(21, ["Does a happy dance"]),
   mascot(22, ["Do Thai dance with", "Does a crazy dance"]),
+  mascot(23, ["Act like a cute", "Does a B-boy dance"]),
+  mascot(24, ["Act cool and smart", "Does a B-boy dance"]),
+  mascot(25, ["Do K-pop dance", "Jumping like a frog"]),
+  mascot(26, ["Do moon walk", "Laugh out loud"]),
+  mascot(27, ["Act smart and cute", "Do K-pop dance"]),
 ];
 
 /**
